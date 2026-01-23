@@ -4,7 +4,7 @@
 import * as yup from 'yup';
 import 'dotenv/config';
 
-// ❌ Não inicializa Stripe sem chave
+// ❌ Não inicializa Stripe sem chave secreta
 // const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 
 const calculateOrderAmount = (items) => {
