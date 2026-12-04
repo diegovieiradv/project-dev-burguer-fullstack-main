@@ -1,134 +1,23 @@
-🍔 DevBurguer — Sistema de Hamburgueria Comercial
+# Dev Burguer Full Stack
 
-Projeto full stack de uma hamburgueria comercial, desenvolvido para simular um sistema real de pedidos, cadastro de produtos e integração entre front-end e back-end.
+Projeto de estudo que simula uma hamburgueria, com catálogo, categorias e criação de pedidos. Reúne frontend React/Vite e backend Node.js no mesmo repositório.
 
-A aplicação segue uma arquitetura clássica, separando responsabilidades e utilizando tecnologias amplamente usadas no mercado.
+| Parte | Onde olhar |
+| --- | --- |
+| Frontend | [`frontend/`](frontend/) · navegação e interface do catálogo |
+| API | [`backend/`](backend/) · rotas, regras e persistência |
+| Banco | [`backend/src/database/migrations/`](backend/src/database/migrations/) · evolução do schema |
 
-📌 Visão Geral
+## Primeira leitura
 
-O DevBurguer é um sistema completo para uma hamburgueria, permitindo:
+1. Veja o [arquivo de rotas](backend/src/routes.js) para entender a API.
+2. Confira as [migrations](backend/src/database/migrations/) antes de configurar um banco de desenvolvimento.
+3. Frontend e backend têm scripts `dev` nos respectivos `package.json`. Configure os serviços em ambiente local antes de testar o fluxo.
 
-Cadastro e listagem de produtos
+O pagamento faz parte do escopo do projeto, mas não é necessário ativar pagamentos reais para avaliar a arquitetura. Use somente ambiente e chaves de teste em qualquer integração.
 
-Organização de pedidos
+As versões separadas de frontend e backend permanecem como histórico. Esta é a versão para entender o projeto integrado.
 
-Comunicação entre front-end e back-end via API REST
+## Licença
 
-Estrutura preparada para integração com pagamento (Stripe – desativado em ambiente local)
-
-🖥️ Front-end
-
-Desenvolvido com foco em desempenho, simplicidade e boas práticas modernas.
-
-Tecnologias utilizadas:
-
-React
-
-Vite
-
-JavaScript (ES6+)
-
-HTML5
-
-CSS3
-
-Principais características:
-
-Interface responsiva
-
-Consumo de API REST
-
-Organização por componentes
-
-Ambiente rápido de desenvolvimento com Vite
-
-⚙️ Back-end
-
-Responsável por toda a regra de negócio e persistência de dados.
-
-Tecnologias utilizadas:
-
-Node.js
-
-Express
-
-PostgreSQL (dados relacionais)
-
-MongoDB (cadastro de produtos)
-
-Docker
-
-JavaScript (ES Modules)
-
-Principais características:
-
-API REST estruturada
-
-Validação de dados
-
-Separação por controllers, rotas e serviços
-
-Preparado para rodar em containers Docker
-
-Integração com Stripe (desabilitada em ambiente local)
-
-🗄️ Banco de Dados
-
-PostgreSQL: utilizado para dados relacionais do sistema
-
-MongoDB: utilizado para cadastro e gerenciamento de produtos
-
-Essa abordagem híbrida permite flexibilidade e escalabilidade, seguindo práticas comuns em sistemas comerciais.
-
-🐳 Docker
-
-O projeto utiliza Docker para facilitar:
-
-Padronização do ambiente
-
-Execução consistente em diferentes máquinas
-
-Preparação para deploy
-
-🚀 Como executar o projeto (ambiente local)
-Pré-requisitos
-
-Node.js
-
-Yarn ou NPM
-
-Docker
-
-PostgreSQL
-
-MongoDB
-
-Back-end
-cd backend
-yarn install
-yarn dev
-
-Front-end
-cd frontend
-yarn install
-yarn dev
-
-🔒 Observações
-
-Integrações externas (como pagamento com Stripe) estão desativadas no ambiente local
-
-Variáveis sensíveis são gerenciadas via .env
-
-Projeto estruturado para fins de estudo e simulação de ambiente real
-
-📚 Objetivo do Projeto
-
-Este projeto foi desenvolvido com foco em:
-
-Prática de desenvolvimento full stack
-
-Organização de código
-
-Uso de múltiplos bancos de dados
-
-Simulação de um sistema comercial real
+[Licença do projeto](LICENSE).
